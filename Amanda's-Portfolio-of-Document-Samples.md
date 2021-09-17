@@ -14,3 +14,4 @@
 ![This is the weather screenshot](https://github.com/aconroy89/user-assistance-amanda/blob/main/Weather.png)
 
 [alpepple01@gmail.com](mailto:alpepple01@gmail.com)
+
